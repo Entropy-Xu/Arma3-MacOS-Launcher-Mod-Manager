@@ -1,0 +1,481 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0CB9C57BFF709DD3B1FE6C9E /* ModDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03BA6262467C07F17D9559EB /* ModDetailView.swift */; };
+		0E21771162AF8425E02EB0B2 /* SteamPathDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30422A401AC79DDB4EA44447 /* SteamPathDetector.swift */; };
+		161EC3E446E68E57947C31A7 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1E51C47E369E768CB0C21BC /* SettingsView.swift */; };
+		2D79CDFE5C6E4E742D15C9B7 /* DependencyChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39A9B27844A21626DB3BAA60 /* DependencyChecker.swift */; };
+		2F31114BD38324897FFAB9BC /* ModManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DBB170383DB3342A714EF45 /* ModManager.swift */; };
+		5364C6A84243DF870BE6EDD3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63F1AF488B1D823631028E32 /* ContentView.swift */; };
+		696C9D0E9EE2438EACFDC7CC /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6FCEC3870A522FB1606BB6C6 /* Localizable.xcstrings */; };
+		6C97B71361B25A2117A77628 /* LaunchConfirmView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C8CD86932963151F08AE60 /* LaunchConfirmView.swift */; };
+		7039C5FF4C0EBD22AE32FA1B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 04F4ACF3A3B0C5490C41215F /* Assets.xcassets */; };
+		70B2096574D9BD983D7D55B1 /* SetupWizardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2274FCEEF71FB9E07A06DF26 /* SetupWizardView.swift */; };
+		770BC5FAE7A52F598FDF6DF8 /* Preset.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20FA8B32BEEA5255C54F622 /* Preset.swift */; };
+		7A7486F9013BB9B4E8181A2D /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F08C3234F2BFB0A44625B06 /* Config.swift */; };
+		832A35E2AF733EA622584035 /* ModListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45C365F3D83C14DA750CFE9C /* ModListView.swift */; };
+		8B52BA354A9882CDB6CEB218 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E627FAE0BECD71F583F47E5 /* SidebarView.swift */; };
+		B41A30F4E7BCE2AD67C8D8CF /* PresetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59FDE4FF6B32580FEEFAEE60 /* PresetViews.swift */; };
+		BC98CCA7E83E0CD6693F8E32 /* SymlinkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F246D4CE91285296CD60F972 /* SymlinkManager.swift */; };
+		CC716CEA83726D3174D257ED /* CDLCRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7D1A170FF108183101D5AB /* CDLCRegistry.swift */; };
+		DA7A2CBA32D545A5BB78E682 /* Arma3ModManagerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 939357C57EC03DA4A7D1592F /* Arma3ModManagerApp.swift */; };
+		DD7A63F17DB597ED1BE421CA /* MetaCppParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C00F636B1AC951FE73489C7 /* MetaCppParser.swift */; };
+		EDEED1280EE91869255317B2 /* Mod.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3524C02BAF01086568F6A99F /* Mod.swift */; };
+		EEE07EB97669DF3D832A3008 /* ModRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2347732642CDF6707C7659A7 /* ModRowView.swift */; };
+		FF6083282760B9CFF30FE711 /* DependencySheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C158FFFFA544A184F3064A0A /* DependencySheetView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		03BA6262467C07F17D9559EB /* ModDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModDetailView.swift; sourceTree = "<group>"; };
+		04F4ACF3A3B0C5490C41215F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1C00F636B1AC951FE73489C7 /* MetaCppParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetaCppParser.swift; sourceTree = "<group>"; };
+		2274FCEEF71FB9E07A06DF26 /* SetupWizardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupWizardView.swift; sourceTree = "<group>"; };
+		2347732642CDF6707C7659A7 /* ModRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModRowView.swift; sourceTree = "<group>"; };
+		2E627FAE0BECD71F583F47E5 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		30422A401AC79DDB4EA44447 /* SteamPathDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SteamPathDetector.swift; sourceTree = "<group>"; };
+		3524C02BAF01086568F6A99F /* Mod.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mod.swift; sourceTree = "<group>"; };
+		3674F94B4CA2409094FB2A8F /* Arma3ModManager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Arma3ModManager.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		39A9B27844A21626DB3BAA60 /* DependencyChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DependencyChecker.swift; sourceTree = "<group>"; };
+		45C365F3D83C14DA750CFE9C /* ModListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModListView.swift; sourceTree = "<group>"; };
+		4F08C3234F2BFB0A44625B06 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		59FDE4FF6B32580FEEFAEE60 /* PresetViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetViews.swift; sourceTree = "<group>"; };
+		63F1AF488B1D823631028E32 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		6DBB170383DB3342A714EF45 /* ModManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModManager.swift; sourceTree = "<group>"; };
+		6FCEC3870A522FB1606BB6C6 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		939357C57EC03DA4A7D1592F /* Arma3ModManagerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Arma3ModManagerApp.swift; sourceTree = "<group>"; };
+		C158FFFFA544A184F3064A0A /* DependencySheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DependencySheetView.swift; sourceTree = "<group>"; };
+		C4C8CD86932963151F08AE60 /* LaunchConfirmView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchConfirmView.swift; sourceTree = "<group>"; };
+		DE7D1A170FF108183101D5AB /* CDLCRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDLCRegistry.swift; sourceTree = "<group>"; };
+		E1E51C47E369E768CB0C21BC /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		E6BB6961BD15EA8499327802 /* Arma3ModManager.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Arma3ModManager.entitlements; sourceTree = "<group>"; };
+		F20FA8B32BEEA5255C54F622 /* Preset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preset.swift; sourceTree = "<group>"; };
+		F246D4CE91285296CD60F972 /* SymlinkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymlinkManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1BB2197241D0F61B1A0C1C17 /* ModList */ = {
+			isa = PBXGroup;
+			children = (
+				45C365F3D83C14DA750CFE9C /* ModListView.swift */,
+				2347732642CDF6707C7659A7 /* ModRowView.swift */,
+			);
+			path = ModList;
+			sourceTree = "<group>";
+		};
+		1FCECF5D51810766ABAFBD44 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				FE4709D77BF000F825204842 /* App */,
+				F5E27528E9CCD605E73A9C93 /* Models */,
+				BA284DE582788ED7C31C261E /* Utilities */,
+				25AF399E8F65B1A158101836 /* Views */,
+				E6BB6961BD15EA8499327802 /* Arma3ModManager.entitlements */,
+				04F4ACF3A3B0C5490C41215F /* Assets.xcassets */,
+				6FCEC3870A522FB1606BB6C6 /* Localizable.xcstrings */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		25AF399E8F65B1A158101836 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				44EA1BD33F98E18FBFD8A7AE /* Detail */,
+				5B1DFC6AC941149B2E99CA01 /* Launch */,
+				1BB2197241D0F61B1A0C1C17 /* ModList */,
+				73AD32583E375FED361C2732 /* Presets */,
+				C7EE823D3F77497BCD7D6817 /* Settings */,
+				A85B0D91E5B8B9130414BED1 /* Sidebar */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		44EA1BD33F98E18FBFD8A7AE /* Detail */ = {
+			isa = PBXGroup;
+			children = (
+				C158FFFFA544A184F3064A0A /* DependencySheetView.swift */,
+				03BA6262467C07F17D9559EB /* ModDetailView.swift */,
+			);
+			path = Detail;
+			sourceTree = "<group>";
+		};
+		5B1DFC6AC941149B2E99CA01 /* Launch */ = {
+			isa = PBXGroup;
+			children = (
+				C4C8CD86932963151F08AE60 /* LaunchConfirmView.swift */,
+			);
+			path = Launch;
+			sourceTree = "<group>";
+		};
+		73AD32583E375FED361C2732 /* Presets */ = {
+			isa = PBXGroup;
+			children = (
+				59FDE4FF6B32580FEEFAEE60 /* PresetViews.swift */,
+			);
+			path = Presets;
+			sourceTree = "<group>";
+		};
+		A85B0D91E5B8B9130414BED1 /* Sidebar */ = {
+			isa = PBXGroup;
+			children = (
+				2E627FAE0BECD71F583F47E5 /* SidebarView.swift */,
+			);
+			path = Sidebar;
+			sourceTree = "<group>";
+		};
+		B3AFECDAE2902CE8ED849B65 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3674F94B4CA2409094FB2A8F /* Arma3ModManager.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BA284DE582788ED7C31C261E /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				DE7D1A170FF108183101D5AB /* CDLCRegistry.swift */,
+				1C00F636B1AC951FE73489C7 /* MetaCppParser.swift */,
+				30422A401AC79DDB4EA44447 /* SteamPathDetector.swift */,
+				F246D4CE91285296CD60F972 /* SymlinkManager.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		C7E0BE29988236B7D978785C = {
+			isa = PBXGroup;
+			children = (
+				1FCECF5D51810766ABAFBD44 /* Sources */,
+				B3AFECDAE2902CE8ED849B65 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C7EE823D3F77497BCD7D6817 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				E1E51C47E369E768CB0C21BC /* SettingsView.swift */,
+				2274FCEEF71FB9E07A06DF26 /* SetupWizardView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		F5E27528E9CCD605E73A9C93 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4F08C3234F2BFB0A44625B06 /* Config.swift */,
+				39A9B27844A21626DB3BAA60 /* DependencyChecker.swift */,
+				3524C02BAF01086568F6A99F /* Mod.swift */,
+				6DBB170383DB3342A714EF45 /* ModManager.swift */,
+				F20FA8B32BEEA5255C54F622 /* Preset.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FE4709D77BF000F825204842 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				939357C57EC03DA4A7D1592F /* Arma3ModManagerApp.swift */,
+				63F1AF488B1D823631028E32 /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CA90D0880CB8EEC8F2E7A38D /* Arma3ModManager */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 21560A82A4007BE8F4FB7407 /* Build configuration list for PBXNativeTarget "Arma3ModManager" */;
+			buildPhases = (
+				6B702ADFCB69D6C1C0BE6AD5 /* Sources */,
+				39FA3F73E8947BB634DF2A37 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Arma3ModManager;
+			packageProductDependencies = (
+			);
+			productName = Arma3ModManager;
+			productReference = 3674F94B4CA2409094FB2A8F /* Arma3ModManager.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		253039DB1CD53C5D09A270A7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					CA90D0880CB8EEC8F2E7A38D = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 6E1B71FC44C4764B71827EF5 /* Build configuration list for PBXProject "Arma3ModManager" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"zh-Hans",
+			);
+			mainGroup = C7E0BE29988236B7D978785C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CA90D0880CB8EEC8F2E7A38D /* Arma3ModManager */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		39FA3F73E8947BB634DF2A37 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7039C5FF4C0EBD22AE32FA1B /* Assets.xcassets in Resources */,
+				696C9D0E9EE2438EACFDC7CC /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6B702ADFCB69D6C1C0BE6AD5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA7A2CBA32D545A5BB78E682 /* Arma3ModManagerApp.swift in Sources */,
+				CC716CEA83726D3174D257ED /* CDLCRegistry.swift in Sources */,
+				7A7486F9013BB9B4E8181A2D /* Config.swift in Sources */,
+				5364C6A84243DF870BE6EDD3 /* ContentView.swift in Sources */,
+				2D79CDFE5C6E4E742D15C9B7 /* DependencyChecker.swift in Sources */,
+				FF6083282760B9CFF30FE711 /* DependencySheetView.swift in Sources */,
+				6C97B71361B25A2117A77628 /* LaunchConfirmView.swift in Sources */,
+				DD7A63F17DB597ED1BE421CA /* MetaCppParser.swift in Sources */,
+				EDEED1280EE91869255317B2 /* Mod.swift in Sources */,
+				0CB9C57BFF709DD3B1FE6C9E /* ModDetailView.swift in Sources */,
+				832A35E2AF733EA622584035 /* ModListView.swift in Sources */,
+				2F31114BD38324897FFAB9BC /* ModManager.swift in Sources */,
+				EEE07EB97669DF3D832A3008 /* ModRowView.swift in Sources */,
+				770BC5FAE7A52F598FDF6DF8 /* Preset.swift in Sources */,
+				B41A30F4E7BCE2AD67C8D8CF /* PresetViews.swift in Sources */,
+				161EC3E446E68E57947C31A7 /* SettingsView.swift in Sources */,
+				70B2096574D9BD983D7D55B1 /* SetupWizardView.swift in Sources */,
+				8B52BA354A9882CDB6CEB218 /* SidebarView.swift in Sources */,
+				0E21771162AF8425E02EB0B2 /* SteamPathDetector.swift in Sources */,
+				BC98CCA7E83E0CD6693F8E32 /* SymlinkManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5522F8866894E7C721CDF410 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		73F7A737EA31AB1653F82592 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Sources/Arma3ModManager.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Arma3 Mod Manager";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.arma3modmanager.app;
+				PRODUCT_NAME = "Arma3 Mod Manager";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		87ADF447B5E4FA8BA316638B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Sources/Arma3ModManager.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Arma3 Mod Manager";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.arma3modmanager.app;
+				PRODUCT_NAME = "Arma3 Mod Manager";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		AA358A7273E4A1C9F0DAABD7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		21560A82A4007BE8F4FB7407 /* Build configuration list for PBXNativeTarget "Arma3ModManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				87ADF447B5E4FA8BA316638B /* Debug */,
+				73F7A737EA31AB1653F82592 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6E1B71FC44C4764B71827EF5 /* Build configuration list for PBXProject "Arma3ModManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA358A7273E4A1C9F0DAABD7 /* Debug */,
+				5522F8866894E7C721CDF410 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 253039DB1CD53C5D09A270A7 /* Project object */;
+}
