@@ -249,9 +249,19 @@ final class ModManager {
         let workshopPath = URL(fileURLWithPath: config.workshopPath)
         let customModsPath = config.customModsPath.map { URL(fileURLWithPath: $0) }
 
-        let execName = config.executableName
+        // Determine which executable to use
+        let execName: String
+        let appName: String
+        if config.useNativeVersion {
+            execName = "ArmA3 AS Native"
+            appName = "ArmA3 AS Native.app"
+        } else {
+            execName = config.executableName
+            appName = "\(execName).app"
+        }
+
         let execPath = gamePath
-            .appendingPathComponent("\(execName).app")
+            .appendingPathComponent(appName)
             .appendingPathComponent("Contents/MacOS/\(execName)")
 
         guard FileManager.default.fileExists(atPath: execPath.path) else {

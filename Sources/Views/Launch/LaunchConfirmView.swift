@@ -11,6 +11,7 @@ struct LaunchConfirmView: View {
     @State private var launchArgs: String = ""
     @State private var launchError: String?
     @State private var isLaunching = false
+    @State private var useNativeVersion = false
 
     var body: some View {
         VStack(spacing: 0) {
@@ -33,6 +34,11 @@ struct LaunchConfirmView: View {
 
             ScrollView {
                 VStack(alignment: .leading, spacing: 20) {
+                    // Game version selector
+                    versionSection
+
+                    Divider()
+
                     // Enabled mods summary
                     modsSection
 
@@ -86,13 +92,37 @@ struct LaunchConfirmView: View {
             }
             .padding()
         }
-        .frame(width: 550, height: 500)
+        .frame(width: 550, height: 550)
         .onAppear {
             launchArgs = manager.config.defaultArgs
+            useNativeVersion = manager.config.useNativeVersion
         }
     }
 
     // MARK: - Sections
+
+    private var versionSection: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text("Game Version")
+                .font(.headline)
+
+            Picker("Version", selection: $useNativeVersion) {
+                Text("Standard (arma3.app)").tag(false)
+                Text("Mac Native (ArmA3 AS Native.app)").tag(true)
+            }
+            .pickerStyle(.radioGroup)
+
+            if useNativeVersion {
+                HStack(spacing: 6) {
+                    Image(systemName: "info.circle")
+                        .foregroundStyle(.blue)
+                    Text("Using Apple Silicon native version for better performance")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
+            }
+        }
+    }
 
     private var modsSection: some View {
         VStack(alignment: .leading, spacing: 12) {
@@ -170,8 +200,9 @@ struct LaunchConfirmView: View {
         isLaunching = true
         launchError = nil
 
-        // Update args if edited
+        // Update args and version preference
         manager.config.defaultArgs = launchArgs
+        manager.config.useNativeVersion = useNativeVersion
         manager.saveConfig()
 
         do {

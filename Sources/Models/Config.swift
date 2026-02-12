@@ -12,6 +12,7 @@ struct Config: Codable {
     var enabledMods: [String]
     var defaultArgs: String
     var presets: [Preset]?
+    var useNativeVersion: Bool
 
     enum CodingKeys: String, CodingKey {
         case gamePath = "game_path"
@@ -21,6 +22,7 @@ struct Config: Codable {
         case enabledMods = "enabled_mods"
         case defaultArgs = "default_args"
         case presets
+        case useNativeVersion = "use_native_version"
     }
 
     /// Default configuration with auto-detected Steam paths
@@ -33,7 +35,8 @@ struct Config: Codable {
             executableName: "arma3",
             enabledMods: [],
             defaultArgs: "-noSplash -skipIntro -world=empty",
-            presets: []
+            presets: [],
+            useNativeVersion: false
         )
     }
 
@@ -52,6 +55,7 @@ struct Config: Codable {
         executableName = try container.decodeIfPresent(String.self, forKey: .executableName) ?? "arma3"
         defaultArgs = try container.decodeIfPresent(String.self, forKey: .defaultArgs) ?? "-noSplash -skipIntro -world=empty"
         presets = try container.decodeIfPresent([Preset].self, forKey: .presets)
+        useNativeVersion = try container.decodeIfPresent(Bool.self, forKey: .useNativeVersion) ?? false
 
         // Backward compatibility: enabled_mods can be strings or numbers
         if let rawMods = try? container.decode([CodableModValue].self, forKey: .enabledMods) {
@@ -63,7 +67,7 @@ struct Config: Codable {
 
     init(gamePath: String, workshopPath: String, customModsPath: String?,
          executableName: String, enabledMods: [String], defaultArgs: String,
-         presets: [Preset]?) {
+         presets: [Preset]?, useNativeVersion: Bool = false) {
         self.gamePath = gamePath
         self.workshopPath = workshopPath
         self.customModsPath = customModsPath
@@ -71,6 +75,7 @@ struct Config: Codable {
         self.enabledMods = enabledMods
         self.defaultArgs = defaultArgs
         self.presets = presets
+        self.useNativeVersion = useNativeVersion
     }
 
     // MARK: - File I/O
